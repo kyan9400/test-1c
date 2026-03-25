@@ -1,0 +1,66 @@
+.vacancy-news__list {
+    display: grid;
+    gap: 24px;
+}
+
+.vacancy-news__item {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    transition: box-shadow 0.2s;
+}
+
+.vacancy-news__item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.vacancy-news__image {
+    flex-shrink: 0;
+    width: 160px;
+}
+
+.vacancy-news__image img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.vacancy-news__content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vacancy-news__title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    text-decoration: none;
+}
+
+.vacancy-news__title:hover {
+    color: #0055a5;
+}
+
+.vacancy-news__date {
+    font-size: 13px;
+    color: #999;
+}
+
+.vacancy-news__preview {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #666;
+}
+
+.vacancy-news__pagination {
+    margin-top: 24px;
+}
+
+.vacancy-news__empty {
+    padding: 32px;
+    text-align: center;
+    color: #999;
+}
